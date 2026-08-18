@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Spice Garden Café</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                Spice Garden Café
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- Home -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <h1>Welcome to Spice Garden Café</h1>
+
+            <p>
+                Delicious food. Fresh ingredients.
+                A perfect place for family and friends.
+            </p>
+
+            <a href="#menu" class="btn">View Menu</a>
+            <a href="#contact" class="btn btn-outline">Book a Table</a>
+
+        </div>
+
+    </section>
+
+
+    <!-- About -->
+    <section id="about" class="section">
+
+        <h2>About Us</h2>
+
+        <p>
+            Spice Garden Café is a welcoming place where great food
+            and comfortable dining come together.
+            We serve freshly prepared dishes using quality ingredients
+            and traditional flavours.
+        </p>
+
+    </section>
+
+
+    <!-- Menu -->
+    <section id="menu" class="section">
+
+        <h2>Our Menu</h2>
+
+        <p class="menu-intro">
+            Enjoy our freshly prepared dishes made with quality ingredients.
+        </p>
+
+
+        <div class="menu-container">
+
+            <div class="menu-card">
+                <small>STARTER</small>
+                <h3>Paneer Tikka</h3>
+                <p>
+                    Grilled paneer marinated with Indian spices
+                    and served hot.
+                </p>
+                <strong>₹220</strong>
+            </div>
+
+
+            <div class="menu-card">
+                <small>MAIN COURSE</small>
+                <h3>Chicken Biryani</h3>
+                <p>
+                    Aromatic basmati rice cooked with tender chicken
+                    and traditional spices.
+                </p>
+                <strong>₹280</strong>
+            </div>
+
+
+            <div class="menu-card">
+                <small>MAIN COURSE</small>
+                <h3>Veg Biryani</h3>
+                <p>
+                    Fresh vegetables tossed with flavorful rice
+                    and aromatic spices.
+                </p>
+                <strong>₹160</strong>
+            </div>
+
+
+            <div class="menu-card">
+                <small>STARTER</small>
+                <h3>Veg Manchurian</h3>
+                <p>
+                    Crispy vegetable balls served with delicious
+                    Manchurian sauce.
+                </p>
+                <strong>₹180</strong>
+            </div>
+
+
+            <div class="menu-card">
+                <small>MAIN COURSE</small>
+                <h3>Butter Chicken</h3>
+                <p>
+                    Tender chicken cooked in a rich and creamy
+                    tomato-based gravy.
+                </p>
+                <strong>₹300</strong>
+            </div>
+
+
+            <div class="menu-card">
+                <small>DESSERT</small>
+                <h3>Gulab Jamun</h3>
+                <p>
+                    Soft and delicious gulab jamun served warm.
+                </p>
+                <strong>₹100</strong>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Gallery -->
+    <section id="gallery" class="section">
+
+        <h2>Food Gallery</h2>
+
+        <div class="gallery">
+
+            <div class="gallery-item">
+                <img
+                    src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=800&q=80"
+                    alt="Indian food">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=800&q=80"
+                    alt="Biryani">
+            </div>
+
+            <div class="gallery-item">
+                <img
+                    src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=800&q=80"
+                    alt="Indian starter">
+            </div>
+
+            <div class="gallery-item">
+                <img
+                    src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80"
+                    alt="Indian dish">
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Reviews -->
+    <section id="reviews" class="section reviews">
+
+        <h2>Customer Reviews</h2>
+
+        <div class="review-card">
+
+            <p>
+                "The food was delicious and the service was excellent!"
+            </p>
+
+            <strong>— Rahul</strong>
+
+        </div>
+
+
+        <div class="review-card">
+
+            <p>
+                "A very nice place to have dinner with family."
+            </p>
+
+            <strong>— Priya</strong>
+
+        </div>
+
+
+        <div class="review-card">
+
+            <p>
+                "The biryani was delicious. Highly recommended!"
+            </p>
+
+            <strong>— Arjun</strong>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact & Booking -->
+    <section id="contact" class="section contact">
+
+        <h2>Book a Table</h2>
+
+        <p>
+            Reserve your table at Spice Garden Café.
+        </p>
+
+
+        <form id="bookingForm" class="booking-form">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Your Name"
+                required
+            >
+
+
+            <input
+                type="tel"
+                id="phone"
+                placeholder="Phone Number"
+                required
+            >
+
+
+            <input
+                type="date"
+                id="date"
+                required
+            >
+
+
+            <input
+                type="time"
+                id="time"
+                required
+            >
+
+
+            <input
+                type="number"
+                id="guests"
+                placeholder="Number of Guests"
+                min="1"
+                required
+            >
+
+
+            <button type="submit" class="btn">
+                Book Table
+            </button>
+
+        </form>
+
+
+        <p id="bookingMessage"></p>
+
+
+        <div class="contact-details">
+
+            <p>📍 Hyderabad, Telangana</p>
+            <p>📞 +91 98765 43210</p>
+            <p>✉️ spicegardencafe@gmail.com</p>
+
+        </div>
+
+    </section>
+
+
+   <!-- Footer -->
+<footer class="footer">
+    <div class="footer-content">
+        <h3>Spice Garden Café</h3>
+        <p>Delicious food. Fresh ingredients. Happy moments.</p>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 Spice Garden Café. All Rights Reserved.
+        </p>
+    </div>
+</footer>
+
+    <!-- WhatsApp -->
+    <a
+    href="https://wa.me/919XXXXXXXXX?text=Hello%20Spice%20Garden%20Café%2C%20I%20would%20like%20to%20book%20a%20table."
+    class="whatsapp-btn"
+    target="_blank"
+>
+    💬 WhatsApp Us
+</a>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
